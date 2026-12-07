@@ -42,7 +42,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/eeeurico/react-midi-controls.git"
+    "url": "git+https://github.com/eeeurico/react-midi-controls.git"
   },
   "peerDependencies": {
     "react": ">=18.0.0",
