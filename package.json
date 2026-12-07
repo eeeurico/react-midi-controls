@@ -1,6 +1,6 @@
 {
   "name": "react-midi-controls",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "description": "React hooks and components for MIDI controller integration",
   "type": "module",
   "main": "dist/index.cjs",
